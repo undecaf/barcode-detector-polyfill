@@ -17,7 +17,7 @@
     "esbuild": "~0.25.6",
     "esbuild-plugin-copy": "~2.1.1",
     "esbuild-plugin-replace": "~1.4.0",
-    "rollup": "~2.61.1",
+    "rollup": "~2.80.0",
     "rollup-plugin-copy": "~3.4.0",
     "rollup-plugin-terser": "~7.0.2"
   }
